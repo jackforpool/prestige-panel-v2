@@ -1,0 +1,17 @@
+{
+  "name": "prestige-panel-railway",
+  "version": "1.0.0",
+  "description": "Prestige Panel (VLESS proxy panel) ported from Cloudflare Workers to run on Railway / any Node.js host",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "ws": "^8.18.0"
+  }
+}
